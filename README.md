@@ -56,34 +56,6 @@ Then open:
 
 ---
 
-## 📦 How to Push this to GitHub
-
-Since Git is not globally configured in your local command line, follow these steps to upload this project to your repository:
-
-1.  **Download Git** if not already installed from [git-scm.com/downloads](https://git-scm.com/downloads).
-2.  Open your terminal inside this folder: `C:\Users\subha\.gemini\antigravity\scratch\denmark-fan-zone`
-3.  Execute the following commands in sequence:
-    ```bash
-    # 1. Initialize local repository
-    git init
-
-    # 2. Point default branch to main
-    git checkout -b main
-
-    # 3. Add all project files
-    git add .
-
-    # 4. Commit files
-    git commit -m "Initial commit: Denmark FIFA Fan Zone Website"
-
-    # 5. Link the remote GitHub repository
-    git remote add origin https://github.com/Ria-Benny/hackathonions
-
-    # 6. Push to GitHub (Requires logging into your GitHub account)
-    git push -u origin main
-    ```
-
----
 
 ## 📁 File Structure
 
