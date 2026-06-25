@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Official Denmark FIFA Fan Zone - A tribute to the Danish Dynamite team, showcasing our legendary players and a vibrant supporter community hub.">
+    <title>Denmark FIFA Fan Zone | Danish Dynamite</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Confetti Canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <!-- Header Section -->
+    <header class="hero-section">
+        <!-- Floating Red & White Orbs for Premium Aesthetic -->
+        <div class="glow-orb orb-red"></div>
+        <div class="glow-orb orb-white"></div>
+        
+        <div class="container hero-container">
+            <div class="flag-badge">
+                <span class="cross-horizontal"></span>
+                <span class="cross-vertical"></span>
+            </div>
+            
+            <div class="hero-title-group">
+                <span class="sub-title">DE RØD-HVIDE COMMUNITY</span>
+                <h1 class="hero-title">DENMARK</h1>
+                <span class="hero-tagline">DANISH DYNAMITE FAN ZONE</span>
+            </div>
+
+            <!-- Stats Bar -->
+            <div class="team-stats-bar glass-panel">
+                <div class="stat-item">
+                    <span class="stat-value">1992</span>
+                    <span class="stat-label">EURO CHAMPIONS</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value">#16</span>
+                    <span class="stat-label">FIFA RANKING</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-value">6x</span>
+                    <span class="stat-label">WORLD CUP APP.</span>
+                </div>
+            </div>
+
+            <!-- Interactive Cheer Station -->
+            <div class="cheer-station glass-panel">
+                <button id="cheer-btn" class="btn btn-primary btn-glow">
+                    <span class="btn-icon">📢</span>
+                    <span class="btn-text">ROAR FOR DENMARK!</span>
+                </button>
+                <div class="cheer-meter-container">
+                    <div class="cheer-meter-label">Fan Decibel Level:</div>
+                    <div class="cheer-meter-bg">
+                        <div id="cheer-meter-bar" class="cheer-meter-bar"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Legends Section -->
+        <section class="section legends-section">
+            <div class="container">
+                <h2 class="section-title">LEGENDS CORNER</h2>
+                <p class="section-subtitle">Danish football giants who carved their names into sport history. Click a card to flip and view their stats.</p>
+                
+                <div class="legends-grid">
+                    <!-- Legend 1: Michael Laudrup -->
+                    <div class="legend-card-container" id="card-laudrup">
+                        <div class="legend-card glass-panel">
+                            <!-- Front of Card -->
+                            <div class="card-face card-front">
+                                <div class="card-glow"></div>
+                                <div class="card-badge">#10</div>
+                                <div class="player-graphic">
+                                    <!-- Shirt SVG -->
+                                    <svg viewBox="0 0 100 100" class="shirt-svg">
+                                        <!-- Shirt Base -->
+                                        <path d="M 30,20 L 70,20 L 78,35 L 68,38 L 65,30 L 65,85 L 35,85 L 35,30 L 32,38 L 22,35 Z" fill="#C60C30" stroke="#FFFFFF" stroke-width="2"/>
+                                        <!-- White Sleeves and Details -->
+                                        <path d="M 22,35 L 32,38 L 30,20 Z" fill="#FFFFFF"/>
+                                        <path d="M 78,35 L 68,38 L 70,20 Z" fill="#FFFFFF"/>
+                                        <!-- Scandinavian Cross pattern on shirt (dynamic/artistic style) -->
+                                        <line x1="45" y1="20" x2="45" y2="85" stroke="#FFFFFF" stroke-width="4"/>
+                                        <line x1="35" y1="45" x2="65" y2="45" stroke="#FFFFFF" stroke-width="4"/>
+                                        <text x="50" y="70" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="20" fill="#FFFFFF">10</text>
+                                    </svg>
+                                    <div class="graphic-glow playmaker-glow"></div>
+                                </div>
+                                <div class="player-info">
+                                    <h3 class="player-name">Michael Laudrup</h3>
+                                    <span class="player-role">Midfield Maestro</span>
+                                    <div class="card-hint">Click to flip stats ↻</div>
+                                </div>
+                            </div>
+                            <!-- Back of Card -->
+                            <div class="card-face card-back">
+                                <div class="card-badge">#10</div>
+                                <h3 class="back-player-name">Michael Laudrup</h3>
+                                <div class="stats-list">
+                                    <div class="stat-row">
+                                        <span class="stat-name">Caps</span>
+                                        <span class="stat-num">104</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-name">Goals</span>
+                                        <span class="stat-num">37</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-name">Career Era</span>
+                                        <span class="stat-num">1982 - 1998</span>
+                                    </div>
+                                </div>
+                                <div class="player-achievements">
+                                    <h4>HONOURS & LEGACY</h4>
+                                    <ul>
+                                        <li>🏆 Danish Footballer of the Century</li>
+                                        <li>✨ 1998 World Cup All-Star Team</li>
+                                        <li>👑 La Liga Champion (Barca & Real)</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-secondary card-back-btn">Close Info</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Legend 2: Peter Schmeichel -->
+                    <div class="legend-card-container" id="card-schmeichel">
+                        <div class="legend-card glass-panel">
+                            <!-- Front of Card -->
+                            <div class="card-face card-front">
+                                <div class="card-glow"></div>
+                                <div class="card-badge">#1</div>
+                                <div class="player-graphic">
+                                    <!-- Goalkeeper Shirt SVG -->
+                                    <svg viewBox="0 0 100 100" class="shirt-svg">
+                                        <!-- Goalkeeper Shirt (Classic 90s vibrant neon elements or black/green) -->
+                                        <path d="M 30,20 L 70,20 L 78,35 L 68,38 L 65,30 L 65,85 L 35,85 L 35,30 L 32,38 L 22,35 Z" fill="#2E7D32" stroke="#FFFFFF" stroke-width="2"/>
+                                        <path d="M 22,35 L 32,38 L 30,20 Z" fill="#000000"/>
+                                        <path d="M 78,35 L 68,38 L 70,20 Z" fill="#000000"/>
+                                        <!-- Goalkeeper Star Symbol -->
+                                        <polygon points="50,28 53,38 64,38 55,44 58,54 50,48 42,54 45,44 36,38 47,38" fill="#FBC02D"/>
+                                        <text x="50" y="70" text-anchor="middle" font-family="'Outfit', sans-serif" font-weight="900" font-size="20" fill="#FFFFFF">1</text>
+                                    </svg>
+                                    <div class="graphic-glow gk-glow"></div>
+                                </div>
+                                <div class="player-info">
+                                    <h3 class="player-name">Peter Schmeichel</h3>
+                                    <span class="player-role">The Great Dane</span>
+                                    <div class="card-hint">Click to flip stats ↻</div>
+                                </div>
+                            </div>
+                            <!-- Back of Card -->
+                            <div class="card-face card-back">
+                                <div class="card-badge">#1</div>
+                                <h3 class="back-player-name">Peter Schmeichel</h3>
+                                <div class="stats-list">
+                                    <div class="stat-row">
+                                        <span class="stat-name">Caps</span>
+                                        <span class="stat-num">129</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-name">Goals</span>
+                                        <span class="stat-num">1</span>
+                                    </div>
+                                    <div class="stat-row">
+                                        <span class="stat-name">Career Era</span>
+                                        <span class="stat-num">1987 - 2001</span>
+                                    </div>
+                                </div>
+                                <div class="player-achievements">
+                                    <h4>HONOURS & LEGACY</h4>
+                                    <ul>
+                                        <li>🏆 UEFA European Champion 1992</li>
+                                        <li>🥇 3x World's Best Goalkeeper</li>
+                                        <li>✨ Premier League Treble Winner (1999)</li>
+                                    </ul>
+                                </div>
+                                <button class="btn btn-secondary card-back-btn">Close Info</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fan Comments Section -->
+        <section class="section comments-section">
+            <div class="container">
+                <div class="comments-layout">
+                    <!-- Comment Input Card -->
+                    <div class="comment-input-card glass-panel">
+                        <h2 class="section-title left-align">LEAVE A CHEER</h2>
+                        <p class="section-subtitle left-align">Post your words of encouragement for the squad! Share the energy.</p>
+                        
+                        <form id="comment-form" onsubmit="event.preventDefault();">
+                            <div class="form-group">
+                                <label for="username">Fan Nickname</label>
+                                <input type="text" id="username" class="form-control" placeholder="e.g. Roligan_92" required maxlength="20">
+                            </div>
+                            <div class="form-group">
+                                <label for="comment-text">Cheer Message</label>
+                                <textarea id="comment-text" class="form-control" rows="3" placeholder="Write your support message here..." required maxlength="150"></textarea>
+                            </div>
+                            <button type="submit" id="submit-comment-btn" class="btn btn-primary">
+                                <span class="btn-icon">⚡</span>
+                                <span>SEND CHEER</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Comments Feed -->
+                    <div class="comments-feed-container">
+                        <div class="feed-header">
+                            <span class="feed-title">Live Supporter Feed</span>
+                            <span class="live-indicator"><span class="pulse-dot"></span> LIVE</span>
+                        </div>
+                        
+                        <div id="comments-feed" class="comments-feed">
+                            <!-- Mock Comment 1 -->
+                            <div class="comment-bubble glass-panel fade-in">
+                                <div class="comment-header">
+                                    <span class="comment-author">Mads_DK92</span>
+                                    <span class="comment-time">Just now</span>
+                                </div>
+                                <p class="comment-body">Danish Dynamite is ready to explode! The spirit of Euro 92 lives in this squad! Let's go Denmark! 🇩🇰🇩🇰</p>
+                                <div class="comment-actions">
+                                    <button class="upvote-btn" onclick="upvoteComment(this)">
+                                        <span class="upvote-icon">❤️</span>
+                                        <span class="upvote-count">14</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <!-- Mock Comment 2 -->
+                            <div class="comment-bubble glass-panel fade-in">
+                                <div class="comment-header">
+                                    <span class="comment-author">Laudrup_Fan</span>
+                                    <span class="comment-time">2 mins ago</span>
+                                </div>
+                                <p class="comment-body">Peter Schmeichel's star jump saves will forever be legendary. Absolute giants of the game. Fantastic to see Michael's legacy honored here too! ⚽🏆</p>
+                                <div class="comment-actions">
+                                    <button class="upvote-btn" onclick="upvoteComment(this)">
+                                        <span class="upvote-icon">❤️</span>
+                                        <span class="upvote-count">22</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Reactions panel -->
+    <div class="reactions-panel glass-panel">
+        <span class="reaction-title">SEND REACTION:</span>
+        <div class="reaction-buttons">
+            <button class="reaction-trigger" data-emoji="🇩🇰">🇩🇰</button>
+            <button class="reaction-trigger" data-emoji="⚽">⚽</button>
+            <button class="reaction-trigger" data-emoji="🏆">🏆</button>
+            <button class="reaction-trigger" data-emoji="🔥">🔥</button>
+            <button class="reaction-trigger" data-emoji="🦁">🦁</button>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container footer-container">
+            <div class="footer-flag">
+                <span class="cross-horizontal"></span>
+                <span class="cross-vertical"></span>
+            </div>
+            <p>&copy; 2026 Denmark FIFA Fan Zone. Designed with passion for Danish Football. Vi er røde, vi er hvide! 🇩🇰</p>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="index.js"></script>
+</body>
+</html>
